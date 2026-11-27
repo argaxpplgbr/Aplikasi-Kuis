@@ -68,8 +68,8 @@ export Keamanan__KodeUndanganGuru="KODE_RAHASIA_GURU"
 
 ```powershell
 # Windows PowerShell
-$env:ConnectionStrings__Mysql="Server=localhost;Port=3306;Database=aplikasi_kuis;User ID=kuis_app;Password=belajar123;DateTimeKind=Utc;CharSet=utf8mb4"
-$env:Keamanan__KodeUndanganGuru="GuruPrakaryaInternasional"
+$env:ConnectionStrings__Mysql="Server=localhost;Port=3306;Database=aplikasi_kuis;User ID=kuis_app;Password=PASSWORD_ANDA;DateTimeKind=Utc;CharSet=utf8mb4"
+$env:Keamanan__KodeUndanganGuru="KODE_RAHASIA_GURU"
 ```
 
 4. Jalankan:
