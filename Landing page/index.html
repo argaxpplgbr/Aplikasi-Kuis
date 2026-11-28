@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f7f3">
+  <meta name="description" content="Belajar C# jadi lebih seru bersama Arena Kuis. Latihan bareng kelas, kumpulkan poin, dan lihat progresmu.">
+  <title>Arena Kuis C# — Belajar Jadi Seru</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <a class="brand" href="#home" aria-label="Arena Kuis, ke beranda"><span class="brand-icon">{#}</span><span>Arena<span class="brand-light">Kuis</span></span></a>
+    <button class="menu-toggle" aria-label="Buka navigasi" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
+    <nav class="nav" id="nav" aria-label="Navigasi utama">
+      <a href="#fitur">Kenapa Arena?</a><a href="#cara-kerja">Cara kerja</a><a href="#preview">Coba kuis</a>
+      <a class="nav-signin" href="/masuk.html">Masuk</a><a class="button button-small" href="/masuk.html?peran=siswa">Mulai gratis <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> BELAJAR C# NGGAK HARUS MEMBOSANKAN</div>
+        <h1>Koding makin jago.<br><span>Belajar makin seru.</span></h1>
+        <p class="hero-text">Ubah latihan C# jadi tantangan yang bikin penasaran. Kerjakan kuis dari kelasmu, kumpulkan poin, dan rayakan setiap kemajuan.</p>
+        <div class="hero-buttons"><a class="button" href="/masuk.html?peran=siswa">Yuk, mulai belajar <span>→</span></a><a class="quiet-link" href="#preview">Lihat dulu, yuk <span>↓</span></a></div>
+        <div class="hero-caption"><span class="caption-stars">✦✦✦</span> Belajar bareng kelas, maju bareng-bareng.</div>
+      </div>
+      <div class="hero-visual" aria-label="Ilustrasi kuis pemrograman">
+        <span class="shape shape-one"></span><span class="shape shape-two"></span>
+        <div class="sticker sticker-top"><span class="sticker-icon purple">{ }</span><span><b>Asah logika</b><small>Satu soal setiap waktu</small></span></div>
+        <div class="mock-card">
+          <div class="mock-head"><span class="dots"><i></i><i></i><i></i></span><span>tantangan-csharp</span><span class="live">● LIVE</span></div>
+          <div class="mock-code"><span><i>01</i> <b>int</b> semangat = <em>100</em>;</span><span><i>02</i> <b>if</b> (jawabanBenar)</span><span><i>03</i> &nbsp;&nbsp;semangat++;</span><span><i>04</i> <small>// kamu pasti bisa!</small></span></div>
+          <div class="mock-question"><span>PERTANYAAN HARI INI</span><h3>Apa hasil dari <code>2 + 3</code>?</h3><div class="mock-answers"><b>A · 4</b><b class="right">B · 5 <i>✓</i></b><b>C · 6</b><b>D · 23</b></div></div>
+          <div class="mock-footer"><span>✦ Jawaban benar dapat poin</span><span class="progress"><i></i></span></div>
+        </div>
+        <div class="sticker sticker-bottom"><span class="sticker-icon gold">★</span><span><b>Poin jadi hadiah</b><small>Kumpulkan, pilih avatar</small></span></div>
+        <span class="sparkle sparkle-one">✳</span><span class="sparkle sparkle-two">✦</span>
+      </div>
+    </section>
+
+    <section class="perks" aria-label="Yang bisa kamu lakukan di Arena Kuis">
+      <article><span class="perk-icon violet">⌘</span><p><b>Kuis bareng kelas</b><small>Ikuti kuis dari gurumu</small></p></article>
+      <article><span class="perk-icon butter">✦</span><p><b>Poin dari jawaban benar</b><small>Makin cepat, ada bonus</small></p></article>
+      <article><span class="perk-icon mint">↗</span><p><b>Lihat perkembanganmu</b><small>Terus tumbuh setiap hari</small></p></article>
+    </section>
+
+    <section class="section features" id="fitur">
+      <div class="section-title"><span class="eyebrow">BELAJAR, BERMAIN, BERTUMBUH</span><h2>Belajar lebih asyik<br>kalau <span>ada tujuannya.</span></h2><p>Semua yang kamu butuhkan untuk belajar C# bersama kelasmu.</p></div>
+      <div class="cards">
+        <article class="feature-card lilac"><span class="feature-icon">⌘</span><span class="card-tag">TANTANG DIRIMU</span><h3>Kuis terasa seperti game</h3><p>Jawab soal C# dari gurumu, kejar waktu, dan dapatkan poin setiap menjawab benar.</p><a href="/masuk.html?peran=siswa">Mulai tantangan <span>↗</span></a><i class="decoration">{ }</i></article>
+        <article class="feature-card cream"><span class="feature-icon">✦</span><span class="card-tag">KUMPULKAN POIN</span><h3>Usahamu ada hadiahnya</h3><p>Tukarkan poin yang kamu kumpulkan dengan skin avatar dan tunjukkan gayamu.</p><a href="/masuk.html?peran=siswa">Cari tahu caranya <span>↗</span></a><i class="decoration">★</i></article>
+        <article class="feature-card sage"><span class="feature-icon">▥</span><span class="card-tag">BELAJAR BARENG</span><h3>Satu kelas, satu tujuan</h3><p>Gabung ke kelas dengan kode dari guru dan temukan kuis yang sudah disiapkan.</p><a href="/masuk.html?peran=siswa">Gabung ke kelas <span>↗</span></a><i class="decoration">⌁</i></article>
+      </div>
+    </section>
+
+    <section class="how" id="cara-kerja"><div class="how-inner">
+      <div class="how-copy"><span class="eyebrow">GAMPANG MULAINYA</span><h2>Tiga langkah kecil.<br><span>Banyak hal baru.</span></h2><p>Masuk ke Arena dan mulai belajar bersama teman sekelasmu.</p><a class="button outline" href="/masuk.html?peran=siswa">Siap mencoba? <span>→</span></a></div>
+      <div class="steps"><article><span>01</span><div><h3>Masuk atau buat akun</h3><p>Pilih peran siswa untuk memulai perjalanan belajarmu.</p></div><b>↗</b></article><article><span>02</span><div><h3>Gabung dengan kelas</h3><p>Minta kode kelas dari guru, lalu masukkan di ruang siswa.</p></div><b>⌘</b></article><article><span>03</span><div><h3>Mainkan kuisnya</h3><p>Jawab pertanyaan, kumpulkan poin, dan cek hasil belajarmu.</p></div><b>✦</b></article></div>
+    </div></section>
+
+    <section class="section try-section" id="preview">
+      <div class="try-copy"><span class="eyebrow">COBA DULU AJA</span><h2>Satu soal kecil.<br><span>Siap jawab?</span></h2><p>Ini hanya contoh singkat. Kuis kelas dan poin tersedia setelah kamu bergabung dengan kelas yang memiliki kuis aktif.</p><a class="quiet-link" href="/masuk.html?peran=siswa">Lanjut ke Arena <span>→</span></a></div>
+      <div class="question-card"><div class="question-meta"><span>CONTOH · C# DASAR</span><small>1 pertanyaan</small></div><h3>Apa yang akan ditampilkan kode ini?</h3><pre><code>Console.WriteLine(2 + 3);</code></pre><div class="answers" role="group" aria-label="Pilih jawaban"><button data-answer="a"><i>A</i> 23</button><button data-answer="b"><i>B</i> 5</button><button data-answer="c"><i>C</i> 2 + 3</button><button data-answer="d"><i>D</i> Tidak ada output</button></div><p class="feedback" aria-live="polite">Pilih jawabanmu di atas!</p></div>
+    </section>
+
+    <section class="closing"><span class="closing-star">✳</span><span class="eyebrow">PETUALANGAN BELAJARMU DIMULAI DI SINI</span><h2>Yuk, bikin C#<br>jadi favoritmu.</h2><p>Siapkan kode kelas dari gurumu dan masuk ke Arena Kuis.</p><a class="button button-white" href="/masuk.html?peran=siswa">Masuk dan mulai <span>→</span></a><a class="teacher-link" href="/masuk.html?peran=guru">Kamu guru? Masuk ke ruang guru ↗</a></section>
+  </main>
+  <footer class="footer"><a class="brand" href="#home"><span class="brand-icon">{#}</span><span>Arena<span class="brand-light">Kuis</span></span></a><span>Belajar C# lebih seru, bareng-bareng.</span><a href="#home">Kembali ke atas ↑</a></footer>
+  <script src="script.js" defer></script>
+</body>
+</html>
